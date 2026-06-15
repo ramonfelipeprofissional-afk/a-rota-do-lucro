@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rota do Lucro — House Flipping EP.#01 | Seja avisado da estreia</title>
+<meta name="description" content="Eles compraram uma casa de alto padrão por R$ 2,6 milhões para revender por até R$ 10 milhões. Acompanhe o EP.#01 de House Flipping da Rota do Lucro. Cadastre-se e seja o primeiro a saber quando o vídeo for ao ar.">
+
+<!-- Open Graph / compartilhamento -->
+<meta property="og:title" content="House Flipping — Rota do Lucro EP.#01">
+<meta property="og:description" content="Comprado por R$ 2,6 milhões. Reposicionado para revender por até R$ 10 milhões. Seja avisado da estreia.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   CONFIGURAÇÃO RÁPIDA  —  edite somente estas duas linhas
+   ============================================================ */
+:root{
+  /* Cores da marca */
+  --laranja:#FF6A1A;
+  --laranja-2:#FF8A3D;
+  --preto:#0a0a0a;
+  --preto-2:#141414;
+  --cinza:#9a9a9a;
+  --branco:#ffffff;
+}
+/* DATA/HORA DA ESTREIA e LINK DO RESPONDI ficam no <script> no fim do arquivo */
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  background:var(--preto);
+  color:var(--branco);
+  line-height:1.5;
+  overflow-x:hidden;
+}
+
+/* Fundo com brilho laranja */
+.bg-glow{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(60% 50% at 80% 0%, rgba(255,106,26,.22), transparent 60%),
+    radial-gradient(50% 50% at 10% 100%, rgba(255,106,26,.12), transparent 60%);
+}
+
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* Topbar */
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.logo{font-family:'Anton',sans-serif;font-size:22px;letter-spacing:3px;text-transform:uppercase}
+.logo span{color:var(--laranja)}
+.ep{font-family:'Anton',sans-serif;color:var(--laranja);font-size:18px;letter-spacing:2px}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:30px 0 60px}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,106,26,.12);border:1px solid rgba(255,106,26,.4);
+  color:var(--laranja-2);font-weight:700;font-size:13px;letter-spacing:1.5px;
+  text-transform:uppercase;padding:8px 14px;border-radius:999px;margin-bottom:22px;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--laranja);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+
+h1{
+  font-family:'Anton',sans-serif;font-weight:400;line-height:.92;
+  font-size:clamp(48px,8vw,104px);text-transform:uppercase;letter-spacing:-1px;
+}
+h1 .or{color:var(--laranja);display:block}
+.sub{font-size:clamp(17px,2.2vw,21px);color:#d7d7d7;margin:20px 0 4px;max-width:520px;font-weight:500}
+.loc{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:var(--cinza);font-weight:600;font-size:14px;
+  border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:8px 14px}
+
+/* Cards de preço */
+.prices{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.price{background:var(--preto-2);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:16px 20px;flex:1;min-width:170px}
+.price .lbl{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--cinza);font-weight:700}
+.price .val{font-family:'Anton',sans-serif;font-size:30px;margin-top:6px}
+.price.alvo .val{color:var(--laranja)}
+
+/* Painel direito */
+.panel{
+  background:linear-gradient(180deg,var(--preto-2),#0d0d0d);
+  border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:34px;
+  box-shadow:0 30px 80px rgba(0,0,0,.5);
+}
+.panel h2{font-family:'Anton',sans-serif;font-size:26px;text-transform:uppercase;line-height:1.05;letter-spacing:.5px}
+.panel p.lead{color:#cfcfcf;margin-top:10px;font-size:15px}
+
+/* Countdown */
+.countdown{display:flex;gap:10px;margin:26px 0 8px}
+.cell{flex:1;background:#000;border:1px solid rgba(255,106,26,.25);border-radius:12px;padding:14px 6px;text-align:center}
+.cell .num{font-family:'Anton',sans-serif;font-size:clamp(28px,5vw,40px);color:var(--branco);line-height:1}
+.cell .unit{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--cinza);margin-top:6px}
+.date-line{text-align:center;color:var(--laranja-2);font-weight:700;font-size:14px;margin-bottom:18px}
+
+/* Form */
+form{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.field{position:relative}
+.field .ic{
+  position:absolute;left:15px;top:50%;transform:translateY(-50%);
+  font-size:16px;opacity:.6;pointer-events:none;transition:opacity .2s ease;
+}
+.field input{
+  width:100%;background:rgba(255,255,255,.04);
+  border:1.5px solid rgba(255,255,255,.12);border-radius:12px;
+  padding:15px 16px 15px 44px;color:#fff;font-size:15px;font-family:inherit;
+  transition:border-color .2s ease, background .2s ease, box-shadow .2s ease;
+  -webkit-appearance:none;appearance:none;
+}
+.field input::placeholder{color:#8a8a8a}
+.field input:focus{
+  outline:none;
+  border-color:var(--laranja);
+  background:rgba(255,106,26,.06);
+  box-shadow:0 0 0 4px rgba(255,106,26,.14);
+}
+.field input:focus + .ic, .field:focus-within .ic{opacity:1}
+button.cta{
+  background:linear-gradient(180deg,var(--laranja-2),var(--laranja));
+  color:#1a0d00;border:none;border-radius:12px;padding:17px;
+  font-family:'Anton',sans-serif;font-size:20px;letter-spacing:1px;text-transform:uppercase;
+  cursor:pointer;transition:transform .15s ease,box-shadow .15s ease;
+  box-shadow:0 12px 30px rgba(255,106,26,.35);
+}
+button.cta:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(255,106,26,.5)}
+button.cta:active{transform:translateY(0)}
+.privacy{font-size:12px;color:#888;text-align:center;margin-top:4px}
+.success{display:none;text-align:center;padding:10px 0}
+.success.show{display:block}
+.success .check{font-family:'Anton',sans-serif;font-size:22px;color:var(--laranja)}
+
+/* Faixa de prova social / detalhes */
+.strip{border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);
+  padding:26px 0;display:flex;gap:40px;flex-wrap:wrap;justify-content:center;text-align:center}
+.strip .item .big{font-family:'Anton',sans-serif;font-size:30px;color:var(--laranja)}
+.strip .item .small{color:var(--cinza);font-size:13px;text-transform:uppercase;letter-spacing:1px}
+
+footer{padding:40px 0;text-align:center;color:#666;font-size:13px}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;gap:34px;padding-top:10px}
+  .panel{order:-1}
+}
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<div class="wrap">
+  <div class="topbar">
+    <div class="logo">ROTA DO <span>LUCRO</span></div>
+    <div class="ep">EP.#01</div>
+  </div>
+
+  <section class="hero">
+    <div>
+      <span class="kicker"><span class="dot"></span> Estreia em breve</span>
+      <h1>House<br>Flipping<span class="or">de alto padrão</span></h1>
+      <p class="sub">Eles compraram uma casa de alto padrão e vão mostrar, do zero, como reposicionar o imóvel para multiplicar o valor de revenda.</p>
+      <span class="loc">📍 Casa Barra da Tijuca — Rio de Janeiro</span>
+
+      <div class="prices">
+        <div class="price">
+          <div class="lbl">Comprado por</div>
+          <div class="val">R$ 2,6 mi</div>
+        </div>
+        <div class="price alvo">
+          <div class="lbl">Revender por até</div>
+          <div class="val">R$ 10 mi</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Seja o primeiro<br>a assistir</h2>
+      <p class="lead">Deixe seu e-mail e a gente te avisa no segundo em que o episódio for ao ar.</p>
+
+      <div class="countdown" id="countdown">
+        <div class="cell"><div class="num" id="d">00</div><div class="unit">dias</div></div>
+        <div class="cell"><div class="num" id="h">00</div><div class="unit">horas</div></div>
+        <div class="cell"><div class="num" id="m">00</div><div class="unit">min</div></div>
+        <div class="cell"><div class="num" id="s">00</div><div class="unit">seg</div></div>
+      </div>
+      <div class="date-line" id="dateLine">Estreia 16/06 às 20h</div>
+
+      <form id="notifyForm">
+        <div class="field">
+          <input type="tel" id="whatsapp" name="whatsapp" placeholder="WhatsApp (com DDD)" required autocomplete="tel" inputmode="tel">
+          <span class="ic">📱</span>
+        </div>
+        <div class="field">
+          <input type="email" id="email" name="email" placeholder="Seu melhor e-mail" required autocomplete="email">
+          <span class="ic">✉️</span>
+        </div>
+        <div class="field">
+          <input type="text" id="instagram" name="instagram" placeholder="@ do seu Instagram" autocomplete="off">
+          <span class="ic">📸</span>
+        </div>
+        <button type="submit" class="cta">Quero ser avisado</button>
+        <p class="privacy">Sem spam. Só o aviso da estreia no WhatsApp e e-mail. 🔒</p>
+      </form>
+
+      <div class="success" id="success">
+        <div class="check">✓ Tudo certo!</div>
+        <p style="color:#cfcfcf;margin-top:6px">Você está na lista. Avisaremos assim que o EP.#01 for ao ar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="item"><div class="big">+R$ 7,4 mi</div><div class="small">de potencial de valorização</div></div>
+    <div class="item"><div class="big">EP.#01</div><div class="small">série House Flipping</div></div>
+    <div class="item"><div class="big">100%</div><div class="small">processo real, sem cortes</div></div>
+  </section>
+
+  <footer>
+    © <span id="ano"></span> Rota do Lucro · Conteúdo educativo sobre investimento imobiliário. Resultados não são garantia de ganhos futuros.
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   ⚙️  CONFIGURAÇÃO — edite só estas duas linhas
+   ============================================================ */
+
+// 1) Data e hora da estreia (ano, mês-1, dia, hora, minuto). Horário de Brasília.
+//    Ex.: 16/06/2026 às 20h  ->  new Date(2026, 5, 16, 20, 0, 0)
+const ESTREIA = new Date(2026, 5, 16, 20, 0, 0);
+
+// 2) Link do seu formulário no Respondi (cole a URL pública do form).
+//    Enquanto estiver vazio, o cadastro mostra a confirmação sem redirecionar.
+const RESPONDI_URL = ""; // ex.: "https://app.respondi.io/seu-formulario"
+
+/* ============================================================
+   Daqui para baixo não precisa mexer.
+   ============================================================ */
+
+// Rótulo de data amigável
+const fmt = ESTREIA.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});
+const hora = ESTREIA.getHours();
+document.getElementById('dateLine').textContent = `Estreia ${fmt} às ${hora}h`;
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+// Contador regressivo
+const elD=document.getElementById('d'),elH=document.getElementById('h'),
+      elM=document.getElementById('m'),elS=document.getElementById('s');
+const pad=n=>String(n).padStart(2,'0');
+
+function tick(){
+  const diff = ESTREIA - new Date();
+  if(diff<=0){
+    document.getElementById('countdown').innerHTML =
+      '<div style="flex:1;text-align:center;font-family:Anton,sans-serif;font-size:28px;color:var(--laranja);text-transform:uppercase">🔴 No ar agora!</div>';
+    document.getElementById('dateLine').textContent = 'O episódio já está disponível.';
+    return;
+  }
+  const d=Math.floor(diff/86400000);
+  const h=Math.floor(diff%86400000/3600000);
+  const m=Math.floor(diff%3600000/60000);
+  const s=Math.floor(diff%60000/1000);
+  elD.textContent=pad(d);elH.textContent=pad(h);elM.textContent=pad(m);elS.textContent=pad(s);
+}
+tick();setInterval(tick,1000);
+
+// Envio do formulário -> Respondi
+document.getElementById('notifyForm').addEventListener('submit',function(e){
+  e.preventDefault();
+
+  // WhatsApp: mantém só números
+  const whatsapp = document.getElementById('whatsapp').value.replace(/\D/g,'');
+  const email = document.getElementById('email').value.trim();
+  // Instagram: garante o @ na frente e remove espaços
+  let ig = document.getElementById('instagram').value.trim().replace(/\s/g,'');
+  if(ig && !ig.startsWith('@')) ig = '@' + ig;
+
+  if(RESPONDI_URL){
+    // Encaminha para o Respondi já com os dados na URL (o Respondi pode usar para pré-preencher)
+    const sep = RESPONDI_URL.includes('?') ? '&' : '?';
+    const qs = new URLSearchParams({whatsapp, email, instagram: ig}).toString();
+    window.location.href = `${RESPONDI_URL}${sep}${qs}`;
+  }else{
+    // Sem link configurado: mostra confirmação local
+    document.getElementById('notifyForm').style.display='none';
+    document.getElementById('success').classList.add('show');
+  }
+});
+</script>
+</body>
+</html>
